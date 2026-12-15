@@ -5,7 +5,7 @@ int main() {
   using T=_ExtInt(512);
   return 0;
 }
-"  HAVE_EXTINT)
+"  BN256_HAVE_EXTINT)
 
 
 add_library (
@@ -17,7 +17,7 @@ target_include_directories (bn256 PUBLIC "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOUR
 
 
 
-if (HAVE_EXTINT)
+if (BN256_HAVE_EXTINT)
         target_compile_definitions(bn256 PUBLIC BN256_HAS_EXTINT)
 endif()
 
